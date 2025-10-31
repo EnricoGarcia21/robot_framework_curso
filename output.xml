@@ -1,161 +1,208 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.3.2 (Python 3.13.9 on win32)" generated="2025-10-31T11:51:18.631434" rpa="false" schemaversion="5">
+<robot generator="Robot 7.3.2 (Python 3.13.9 on win32)" generated="2025-10-31T18:55:26.676496" rpa="false" schemaversion="5">
 <suite id="s1" name="Teste" source="c:\Users\enric\Desktop\robot-framework\Projetin\teste.robot">
-<test id="s1-t1" name="Teste 01" line="51">
+<test id="s1-t1" name="Teste 01" line="63">
 <kw name="Open Browser" owner="SeleniumLibrary" type="SETUP">
-<msg time="2025-10-31T11:51:19.260831" level="INFO">Opening browser 'chrome' to base url 'https://www.rockauto.com/en/catalog/abarth'.</msg>
+<msg time="2025-10-31T18:55:27.515857" level="INFO">Opening browser 'chrome' to base url 'https://www.rockauto.com/en/catalog/abarth'.</msg>
 <arg>${site}</arg>
 <arg>chrome</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2025-10-31T11:51:19.260080" elapsed="5.610573"/>
+<status status="PASS" start="2025-10-31T18:55:27.514632" elapsed="10.841238"/>
 </kw>
 <kw name="Acessar o site">
 <kw name="Go To" owner="SeleniumLibrary">
-<msg time="2025-10-31T11:51:24.874803" level="INFO">Opening url 'https://www.rockauto.com/en/catalog/abarth'</msg>
+<msg time="2025-10-31T18:55:38.360361" level="INFO">Opening url 'https://www.rockauto.com/en/catalog/abarth'</msg>
 <arg>${site}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="PASS" start="2025-10-31T11:51:24.873887" elapsed="0.598722"/>
+<status status="PASS" start="2025-10-31T18:55:38.359524" elapsed="0.895791"/>
 </kw>
 <kw name="Pause Execution" owner="Dialogs">
 <doc>Pauses execution until user clicks ``Ok`` button.</doc>
-<status status="PASS" start="2025-10-31T11:51:25.473605" elapsed="1.012699"/>
+<status status="PASS" start="2025-10-31T18:55:39.256096" elapsed="15.746508"/>
 </kw>
-<status status="PASS" start="2025-10-31T11:51:24.872530" elapsed="1.614492"/>
+<status status="PASS" start="2025-10-31T18:55:38.358219" elapsed="16.645035"/>
 </kw>
 <kw name="Acessar o ano">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${chek_ano}</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-10-31T11:51:26.506923" elapsed="0.222430"/>
+<status status="PASS" start="2025-10-31T18:55:55.009102" elapsed="0.112640"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-10-31T11:51:26.731048" level="INFO">Clicking element '(//td[@class='niconspace ncollapsedicon']//a)[1]'.</msg>
+<msg time="2025-10-31T18:55:55.123224" level="INFO">Clicking element '(//td[@class='niconspace ncollapsedicon']//a)[1]'.</msg>
 <arg>${chek_ano}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-10-31T11:51:26.730122" elapsed="0.168756"/>
+<status status="PASS" start="2025-10-31T18:55:55.122361" elapsed="0.201451"/>
 </kw>
 <kw name="Pause Execution" owner="Dialogs">
 <doc>Pauses execution until user clicks ``Ok`` button.</doc>
-<status status="PASS" start="2025-10-31T11:51:26.899501" elapsed="0.924127"/>
+<status status="PASS" start="2025-10-31T18:55:55.324402" elapsed="8.801458"/>
 </kw>
-<status status="PASS" start="2025-10-31T11:51:26.504682" elapsed="1.319603"/>
+<status status="PASS" start="2025-10-31T18:55:55.007837" elapsed="9.118544"/>
 </kw>
 <kw name="Acessar o segundo ano">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${chek_ano_segundo}</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-10-31T11:51:27.834246" elapsed="0.088978"/>
+<status status="PASS" start="2025-10-31T18:56:04.132630" elapsed="0.165358"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-10-31T11:51:27.924172" level="INFO">Clicking element '(//td[@class='niconspace ncollapsedicon']//a)[3]'.</msg>
+<msg time="2025-10-31T18:56:04.299643" level="INFO">Clicking element '(//td[@class='niconspace ncollapsedicon']//a)[3]'.</msg>
 <arg>${chek_ano_segundo}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-10-31T11:51:27.923667" elapsed="0.189113"/>
+<status status="PASS" start="2025-10-31T18:56:04.298789" elapsed="0.143890"/>
 </kw>
 <kw name="Pause Execution" owner="Dialogs">
 <doc>Pauses execution until user clicks ``Ok`` button.</doc>
-<status status="PASS" start="2025-10-31T11:51:28.113567" elapsed="1.011035"/>
+<status status="PASS" start="2025-10-31T18:56:04.443345" elapsed="3.073207"/>
 </kw>
-<status status="PASS" start="2025-10-31T11:51:27.833067" elapsed="1.294864"/>
+<status status="PASS" start="2025-10-31T18:56:04.130667" elapsed="3.386820"/>
 </kw>
 <kw name="Acessar o sistema de arrefecimento">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${check_cooling}</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-10-31T11:51:29.146039" elapsed="0.143669"/>
+<status status="PASS" start="2025-10-31T18:56:07.536173" elapsed="0.174837"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-10-31T11:51:29.290639" level="INFO">Clicking element '(//td[@class='niconspace ncollapsedicon']//a)[3]'.</msg>
+<msg time="2025-10-31T18:56:07.712535" level="INFO">Clicking element '(//td[@class='niconspace ncollapsedicon']//a)[3]'.</msg>
 <arg>${check_cooling}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-10-31T11:51:29.290157" elapsed="0.145125"/>
+<status status="PASS" start="2025-10-31T18:56:07.711722" elapsed="0.168764"/>
 </kw>
 <kw name="Pause Execution" owner="Dialogs">
 <doc>Pauses execution until user clicks ``Ok`` button.</doc>
-<status status="PASS" start="2025-10-31T11:51:29.435905" elapsed="1.047508"/>
+<status status="PASS" start="2025-10-31T18:56:07.881301" elapsed="6.582762"/>
 </kw>
-<status status="PASS" start="2025-10-31T11:51:29.143452" elapsed="1.340663"/>
+<status status="PASS" start="2025-10-31T18:56:07.535017" elapsed="6.929667"/>
 </kw>
 <kw name="Acessar o sistema de arrefecimento2">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${check_coolanr}</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-10-31T11:51:30.501711" elapsed="0.251149"/>
+<status status="PASS" start="2025-10-31T18:56:14.478049" elapsed="0.080838"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-10-31T11:51:30.754455" level="INFO">Clicking element '(//td[@class='niconspace ncollapsedicon']//a)[3]'.</msg>
+<msg time="2025-10-31T18:56:14.559839" level="INFO">Clicking element '(//td[@class='niconspace ncollapsedicon']//a)[3]'.</msg>
 <arg>${check_coolanr}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-10-31T11:51:30.753581" elapsed="0.366941"/>
+<status status="PASS" start="2025-10-31T18:56:14.559339" elapsed="0.155632"/>
 </kw>
 <kw name="Pause Execution" owner="Dialogs">
 <doc>Pauses execution until user clicks ``Ok`` button.</doc>
-<status status="PASS" start="2025-10-31T11:51:31.121410" elapsed="1.435099"/>
+<status status="PASS" start="2025-10-31T18:56:14.716042" elapsed="4.545069"/>
 </kw>
-<status status="PASS" start="2025-10-31T11:51:30.500521" elapsed="2.056662"/>
+<status status="PASS" start="2025-10-31T18:56:14.476935" elapsed="4.785203"/>
 </kw>
 <kw name="Acessar o produto">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>${acessar_produto}</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2025-10-31T11:51:32.590429" elapsed="0.160133"/>
+<status status="PASS" start="2025-10-31T18:56:19.282356" elapsed="0.141419"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2025-10-31T11:51:32.752046" level="INFO">Clicking element '(//span[contains(@class,'collapsed input-border')]//span)[3]'.</msg>
+<msg time="2025-10-31T18:56:19.425436" level="INFO">Clicking element '(//span[@class='down-arrow'])[3]'.</msg>
 <arg>${acessar_produto}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2025-10-31T11:51:32.751368" elapsed="0.166928"/>
+<status status="PASS" start="2025-10-31T18:56:19.424517" elapsed="0.133370"/>
 </kw>
 <kw name="Pause Execution" owner="Dialogs">
 <doc>Pauses execution until user clicks ``Ok`` button.</doc>
-<status status="PASS" start="2025-10-31T11:51:32.918724" elapsed="0.949162"/>
+<status status="PASS" start="2025-10-31T18:56:19.558364" elapsed="1.544828"/>
 </kw>
 <kw name="Sleep" owner="BuiltIn">
-<msg time="2025-10-31T11:51:35.870328" level="INFO">Slept 2 seconds.</msg>
+<msg time="2025-10-31T18:56:23.111363" level="INFO">Slept 2 seconds.</msg>
 <arg>2s</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="PASS" start="2025-10-31T11:51:33.868651" elapsed="2.002308"/>
+<status status="PASS" start="2025-10-31T18:56:21.103890" elapsed="2.008298"/>
 </kw>
-<status status="PASS" start="2025-10-31T11:51:32.589358" elapsed="3.282095"/>
+<status status="PASS" start="2025-10-31T18:56:19.277609" elapsed="3.835007"/>
 </kw>
 <kw name="Selecionar produto">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
-<msg time="2025-10-31T11:51:41.126759" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-9.png"&gt;&lt;img src="selenium-screenshot-9.png" width="800px"&gt;&lt;/a&gt;</msg>
-<msg time="2025-10-31T11:51:41.127627" level="FAIL">Element '//div[@id='ddrepl[optionchoice[364]][list-item][2][inner]']' not visible after 5 seconds.</msg>
 <arg>${selecionar_produto}</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="FAIL" start="2025-10-31T11:51:35.881478" elapsed="5.254754">Element '//div[@id='ddrepl[optionchoice[364]][list-item][2][inner]']' not visible after 5 seconds.</status>
+<status status="PASS" start="2025-10-31T18:56:23.115269" elapsed="0.095977"/>
 </kw>
 <kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-31T18:56:23.212258" level="INFO">Clicking element '//div[@id='ddrepl[optionchoice[383]][list-item][2][inner]']/span[1]'.</msg>
 <arg>${selecionar_produto}</arg>
 <doc>Click the element identified by ``locator``.</doc>
-<status status="NOT RUN" start="2025-10-31T11:51:41.137116" elapsed="0.000390"/>
+<status status="PASS" start="2025-10-31T18:56:23.211766" elapsed="0.148204"/>
 </kw>
 <kw name="Pause Execution" owner="Dialogs">
 <doc>Pauses execution until user clicks ``Ok`` button.</doc>
-<status status="NOT RUN" start="2025-10-31T11:51:41.138121" elapsed="0.000321"/>
+<status status="PASS" start="2025-10-31T18:56:23.360653" elapsed="1.315166"/>
 </kw>
-<status status="FAIL" start="2025-10-31T11:51:35.879829" elapsed="5.259295">Element '//div[@id='ddrepl[optionchoice[364]][list-item][2][inner]']' not visible after 5 seconds.</status>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-31T18:56:29.689147" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-31T18:56:24.687785" elapsed="5.001806"/>
+</kw>
+<status status="PASS" start="2025-10-31T18:56:23.114115" elapsed="6.575780"/>
+</kw>
+<kw name="Selecionar Quantidade do produto">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${selecionar_qtde}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-10-31T18:56:29.692058" elapsed="0.066180"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-31T18:56:29.759728" level="INFO">Clicking element '//table[@id='listingquantitytable[383]']/tbody[1]/tr[1]/td[3]/div[1]/img[1]'.</msg>
+<arg>${selecionar_qtde}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-31T18:56:29.758868" elapsed="0.143659"/>
+</kw>
+<kw name="Pause Execution" owner="Dialogs">
+<doc>Pauses execution until user clicks ``Ok`` button.</doc>
+<status status="PASS" start="2025-10-31T18:56:29.903217" elapsed="1.440061"/>
+</kw>
+<status status="PASS" start="2025-10-31T18:56:29.690962" elapsed="1.655869"/>
+</kw>
+<kw name="Adicionar ao carrinho">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${add_carrinh}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-10-31T18:56:31.361787" elapsed="0.074767"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-10-31T18:56:31.437470" level="INFO">Clicking element '//table[@class='nobmp']/tbody[3]/tr[2]/td[1]/div[1]/div[2]/div[1]/a[1]'.</msg>
+<arg>${add_carrinh}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-31T18:56:31.436998" elapsed="0.252860"/>
+</kw>
+<kw name="Pause Execution" owner="Dialogs">
+<doc>Pauses execution until user clicks ``Ok`` button.</doc>
+<status status="PASS" start="2025-10-31T18:56:31.690644" elapsed="4.100895"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-10-31T18:56:37.793338" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-10-31T18:56:35.792264" elapsed="2.001513"/>
+</kw>
+<status status="PASS" start="2025-10-31T18:56:31.356261" elapsed="6.437790"/>
 </kw>
 <kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
 <doc>Closes all open browsers and resets the browser cache.</doc>
-<status status="PASS" start="2025-10-31T11:51:41.168512" elapsed="2.665682"/>
+<status status="PASS" start="2025-10-31T18:56:37.796419" elapsed="2.543901"/>
 </kw>
 <doc>Esse teste serve para acessar o site rockauto</doc>
 <tag>rockauto</tag>
-<status status="FAIL" start="2025-10-31T11:51:19.256030" elapsed="24.582565">Element '//div[@id='ddrepl[optionchoice[364]][list-item][2][inner]']' not visible after 5 seconds.</status>
+<status status="PASS" start="2025-10-31T18:55:27.509111" elapsed="72.832295"/>
 </test>
-<status status="FAIL" start="2025-10-31T11:51:18.649398" elapsed="25.196541"/>
+<status status="PASS" start="2025-10-31T18:55:26.697225" elapsed="73.648136"/>
 </suite>
 <statistics>
 <total>
-<stat pass="0" fail="1" skip="0">All Tests</stat>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
 </total>
 <tag>
-<stat pass="0" fail="1" skip="0">rockauto</stat>
+<stat pass="1" fail="0" skip="0">rockauto</stat>
 </tag>
 <suite>
-<stat name="Teste" id="s1" pass="0" fail="1" skip="0">Teste</stat>
+<stat name="Teste" id="s1" pass="1" fail="0" skip="0">Teste</stat>
 </suite>
 </statistics>
 <errors>

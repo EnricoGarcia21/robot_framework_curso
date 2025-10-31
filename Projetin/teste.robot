@@ -10,8 +10,10 @@ ${chek_ano}   (//td[@class='niconspace ncollapsedicon']//a)[1]
 ${chek_ano_segundo}     (//td[@class='niconspace ncollapsedicon']//a)[3]
 ${check_cooling}    (//td[@class='niconspace ncollapsedicon']//a)[3]
 ${check_coolanr}    (//td[@class='niconspace ncollapsedicon']//a)[3]
-${acessar_produto}    (//span[contains(@class,'collapsed input-border')]//span)[3]
-${selecionar_produto}   //div[@id='ddrepl[optionchoice[364]][list-item][2][inner]']
+${acessar_produto}    (//span[@class='down-arrow'])[3]
+${selecionar_produto}   //div[@id='ddrepl[optionchoice[383]][list-item][2][inner]']/span[1]
+${selecionar_qtde}    //table[@id='listingquantitytable[383]']/tbody[1]/tr[1]/td[3]/div[1]/img[1]
+${add_carrinh}     //table[@class='nobmp']/tbody[3]/tr[2]/td[1]/div[1]/div[2]/div[1]/a[1]
 *** Keywords ***
 
 Acessar o site
@@ -47,6 +49,16 @@ Selecionar produto
     Wait Until Element Is Visible    ${selecionar_produto}
     Click Element    ${selecionar_produto}
     Pause Execution
+    Sleep    5s
+Selecionar Quantidade do produto
+    Wait Until Element Is Visible    ${selecionar_qtde}
+    Click Element    ${selecionar_qtde}
+    Pause Execution
+Adicionar ao carrinho
+    Wait Until Element Is Visible    ${add_carrinh}
+    Click Element    ${add_carrinh}
+    Pause Execution
+    Sleep    2s
 *** Test Cases ***
 Teste 01
     [Documentation]    Esse teste serve para acessar o site rockauto
@@ -58,3 +70,5 @@ Teste 01
     Acessar o sistema de arrefecimento2
     Acessar o produto
     Selecionar produto
+    Selecionar Quantidade do produto
+    Adicionar ao carrinho
